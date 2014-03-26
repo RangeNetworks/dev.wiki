@@ -9,6 +9,10 @@
 - [Installing](#installing)
 - [Exploring](#exploring)
 
+### Disclaimer
+
+_These instructions are admittedly focused around a very specific collection of hardware and software, namely those that are used in the products that Range Networks ships. We are working to change this so instructions are provided for a wide variety of Linux distributions and architectures as well as for SDR hardware from different vendors._
+
 # Development Environment
 
 Use this section to setup a development environment that is identical to those used internally at Range Networks. We are working to support other development environments setups in the future but this one is guaranteed to work.
