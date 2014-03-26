@@ -39,6 +39,6 @@ The OpenBTS project utilizes several new features in Git. To make sure your clie
 
 Once you have git installed, most of the remaining installation process is automated via scripts.
 
-## Initial Clone and Build
+## Onward!
 
-placeholder
+Now that you have a development environment prepared, move on to [[downloading the source|Downloading-the-Source]].
