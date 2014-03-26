@@ -2,6 +2,9 @@
   - [Install Base Operating System](#install-base-operating-system)
   - [Install a Modern Git](#install-a-modern-git)
 - [Downloading](#downloading)
+  - [Tools](#tools)
+  - [Components](#components)
+- [Building](#building)
 
 # Development Environment
 
