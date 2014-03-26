@@ -25,3 +25,5 @@ Now, to download all of the components simply run the clone script.
 $ cd dev
 $ ./clone.sh
 ```
+
+### &#10144; Next: [[Building|Building]]
