@@ -55,7 +55,7 @@ Several software components are needed to actually create a usable mobile networ
 
 ## Tools
 
-From the command line in your [[fresh development environment|Development-Environment]], execute the following to download the most recent set of tools:
+From the command line in your fresh development environment, execute the following to download the most recent set of tools:
 
 ```
 $ git clone https://github.com/RangeNetworks/dev.git
