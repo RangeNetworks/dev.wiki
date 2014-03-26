@@ -1,5 +1,5 @@
-1. [[Development Environment|Home#Development-Environment]]
-1. [[Downloading|Home#Downloading]]
+1. [[Development Environment|#development-environment]]
+1. [[Downloading|#downloading]]
 
 # Development Environment
 
