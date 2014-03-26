@@ -1,5 +1,6 @@
-1. [Development Environment](#development-environment)
-1. [Downloading](#downloading)
+- [Development Environment](#development-environment)
+  - [Install Base Operating System](#install-base-operating-system]
+- [Downloading](#downloading)
 
 # Development Environment
 
