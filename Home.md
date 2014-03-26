@@ -1,10 +1,13 @@
 - [Development Environment](#development-environment)
   - [Install Base Operating System](#install-base-operating-system)
-  - [Install a Modern Git](#install-a-modern-git)
+  - [Update Git](#update-git)
 - [Downloading](#downloading)
   - [Tools](#tools)
   - [Components](#components)
+- [Selecting a Branch or Tag](#selecting-a-branch-or-tag)
 - [Building](#building)
+- [Installing](#installing)
+- [Exploring](#exploring)
 
 # Development Environment
 
@@ -38,14 +41,16 @@ If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip th
 1. select "yes" to "Install the GRUB boot loader on a hard disk"
 1. select "continue" to "Finish the installation"
 
-## Install a Modern Git
+## Update Git
 
 The OpenBTS project utilizes several new features in Git. To make sure your client is compatible (e.g. newer than 1.8.2), perform the following.
 
-    $ sudo add-apt-repository ppa:git-core/ppa
-    (press enter to continue)
-    $ sudo apt-get update
-    $ sudo apt-get install git
+```
+$ sudo add-apt-repository ppa:git-core/ppa
+(press enter to continue)
+$ sudo apt-get update
+$ sudo apt-get install git
+```
 
 Once you have git installed, most of the remaining installation process is automated via scripts.
 
@@ -72,13 +77,71 @@ git version 1.9.1
 
 This development scripts assume that you have SSH keys set up for GitHub. If you do not, please [[follow these instructions|https://help.github.com/articles/generating-ssh-keys]] to set them up before proceeding.
 
-Now, to download all of the components simply run the clone script. 
+Now, to download all of the components simply run the ```clone.sh``` script. 
 
 ```
 $ cd dev
 $ ./clone.sh
 ```
 
+# Selecting a Branch or Tag
+
+Before building, you should choose which branch or tag you'd like to compile using ```switchto.sh```.
+
+```
+$ ./switchto.sh master
+(or)
+$ ./switchto.sh 4.0
+(or)
+$ ./switchto.sh v4.0.0
+```
+
 # Building
 
-asdf
+The ```build.sh``` script will automatically install any build dependencies (building them manually when required). After dependencies are taken care of, each component is compiled into an installable package.
+
+```
+$ ./build.sh
+```
+
+Compiled packages are now in a new directory named ```BUILD-sometimestamp```.
+
+# Installing
+
+Use dpkg to install the fresh packages (this will complain about dependencies):
+
+```
+$ sudo dpkg -i BUILD-timestamp/*.deb
+```
+
+To have Aptitude resolve the dependencies, execute the following:
+
+```
+$ sudo apt-get -f install
+```
+
+When prompted about overwriting existing configuration files, use your own judgement. It is recommended to overwrite all files to make sure things work out of the box. However, overwriting ```/etc/network/interfaces``` will set your system to a static IP instead of whatever you had configured previously.
+
+# Running
+
+Each component has an Upstart service definition for Ubuntu. To start all the required services, execute the following:
+
+```
+$ sudo start sipauthserve
+$ sudo start smqueue
+$ sudo start openbts
+$ sudo start asterisk
+```
+
+Conversely, to stop them:
+
+```
+$ sudo stop sipauthserve
+$ sudo stop smqueue
+$ sudo stop openbts
+$ sudo stop asterisk
+```
+
+# Exploring
+
+placeholder
