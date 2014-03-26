@@ -1,5 +1,6 @@
 - [Development Environment](#development-environment)
   - [Install Base Operating System](#install-base-operating-system)
+  - [Install a Modern Git](#install-a-modern-git)
 - [Downloading](#downloading)
 
 # Development Environment
@@ -34,7 +35,7 @@ If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip th
 1. select "yes" to "Install the GRUB boot loader on a hard disk"
 1. select "continue" to "Finish the installation"
 
-## Installing a Modern Git
+## Install a Modern Git
 
 The OpenBTS project utilizes several new features in Git. To make sure your client is compatible (e.g. newer than 1.8.2), perform the following.
 
