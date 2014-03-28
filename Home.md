@@ -21,6 +21,8 @@ Use this section to setup a development environment that is identical to those u
 
 ## Install Base Operating System
 
+_Note: The AMD64 architecture is now building correctly on all packages but has not yet undergone functional testing. If you are interested in trying it out, please use a 64-bit Ubuntu flavor and then select the "master" branch when building below._
+
 If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip this section.
 
 1. download Ubuntu Server 32-bit 12.04.4 LTS [from here](http://sunsite.rediris.es/mirror/ubuntu-releases/precise/ubuntu-12.04.4-server-i386.iso)
