@@ -8,6 +8,8 @@
 - [Building](#building)
 - [Installing](#installing)
 - [Exploring](#exploring)
+  - [OpenBTS Command Line Interface](#openbts-command-line-interface)
+  - [Subscriber Registry Database](#subscriber-registry-database)
 
 ### Disclaimer
 
@@ -152,4 +154,30 @@ $ sudo stop asterisk
 
 # Exploring
 
-placeholder
+## OpenBTS Command Line Interface
+
+```
+$ cd /OpenBTS
+$ sudo ./OpenBTSCLI
+OpenBTS> help       (list all commands available)
+OpenBTS> audit      (check if your configuration is correct)
+OpenBTS> config     (list all parameters)
+OpenBTS> config XYZ (list all parameters that contain XYZ)
+OpenBTS> devconfig  (change developer and factory parameters)
+OpenBTS> trxconfig  (view the factory radio calibration) [so far only on Range Networks equipment]
+OpenBTS> chans      (view the currently active channels)
+OpenBTS> tmsis      (view all IMSIs that have interacted with the system)
+OpenBTS> trans      (view all completed transactions like calls and sms)
+OpenBTS> quit
+```
+
+## Subscriber Registry Database
+
+```
+$ sudo sqlite3 /var/lib/asterisk/sqlite3dir/sqlite3.db
+sqlite> .tables
+DIALDATA_TABLE RRLP SIP_BUDDIES rates
+sqlite> select * from sip_buddies;
+sqlite> select * from dialdata_table;
+sqlite .quit
+```
