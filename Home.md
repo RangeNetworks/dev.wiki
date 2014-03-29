@@ -158,7 +158,7 @@ $ sudo stop asterisk
 
 ```
 $ cd /OpenBTS
-$ sudo ./OpenBTSCLI
+$ ./OpenBTSCLI
 OpenBTS> help       (list all commands available)
 OpenBTS> audit      (check if your configuration is correct)
 OpenBTS> config     (list all parameters)
