@@ -179,5 +179,5 @@ sqlite> .tables
 DIALDATA_TABLE RRLP SIP_BUDDIES rates
 sqlite> select * from sip_buddies;
 sqlite> select * from dialdata_table;
-sqlite .quit
+sqlite> .quit
 ```
