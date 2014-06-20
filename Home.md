@@ -56,7 +56,7 @@ If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip th
 The OpenBTS project utilizes several new features in Git. To make sure your client is compatible (e.g. newer than 1.8.2), perform the following.
 
 ```
-$ sudo apt-get install python-software-properties
+$ sudo apt-get install software-properties-common python-software-properties
 $ sudo add-apt-repository ppa:git-core/ppa
 (press enter to continue)
 $ sudo apt-get update
