@@ -112,17 +112,17 @@ $ ./switchto.sh v4.0.0
 The ```build.sh``` script will automatically install any build dependencies (building them manually when required). After dependencies are taken care of, each component is compiled into an installable package.
 
 ```
-$ ./build.sh
+$ ./build.sh <radio-type>
 ```
 
-Compiled packages are now in a new directory named ```BUILD-sometimestamp```.
+Compiled packages are now in a new directory named ```BUILDS/sometimestamp```.
 
 # Installing
 
 Use dpkg to install the fresh packages (this will complain about dependencies):
 
 ```
-$ sudo dpkg -i BUILD-timestamp/*.deb
+$ sudo dpkg -i BUILDS/timestamp/*.deb
 ```
 
 To have Aptitude resolve the dependencies, execute the following:
