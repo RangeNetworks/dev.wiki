@@ -27,7 +27,7 @@ _Note: The AMD64 architecture is now building correctly on all packages but has 
 
 If you're already running Ubuntu Desktop or Server 32-bit 16.04, you can skip this section.
 
-1. download Ubuntu Server 32-bit 16.04.6 LTS [from here](https://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-i386.iso)
+1. download Ubuntu Desktop 32-bit 16.04.6 [from here](https://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-i386.iso)
 1. boot the .iso on a fresh machine (VMWare virtual machines are also often used)
 1. select "English" for language
 1. press F4
