@@ -25,9 +25,9 @@ Use this section to setup a development environment that is identical to those u
 
 _Note: The AMD64 architecture is now building correctly on all packages but has not yet undergone functional testing. If you are interested in trying it out, please use a 64-bit Ubuntu flavor and then select the "master" branch when building below._
 
-If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip this section.
+If you're already running Ubuntu Desktop or Server 32-bit 16.04, you can skip this section.
 
-1. download Ubuntu Server 32-bit 12.04.4 LTS [from here](http://sunsite.rediris.es/mirror/ubuntu-releases/precise/ubuntu-12.04.4-server-i386.iso)
+1. download Ubuntu Server 32-bit 16.04.4 LTS [from here](https://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-i386.iso)
 1. boot the .iso on a fresh machine (VMWare virtual machines are also often used)
 1. select "English" for language
 1. press F4
